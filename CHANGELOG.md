@@ -4,15 +4,15 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-11-29)
 
 <section class="issues">
 
 ### Closed Issues
 
-This release closes the following issue:
+A total of 2 issues were closed in this release:
 
-[#16095](https://github.com/stdlib-js/stdlib/issues/16095)
+[#16095](https://github.com/stdlib-js/stdlib/issues/16095), [#16563](https://github.com/stdlib-js/stdlib/issues/16563)
 
 </section>
 
@@ -24,6 +24,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`98e305a`](https://github.com/stdlib-js/stdlib/commit/98e305a0e0fd48ac18fa49199ed1c056e3c2659f) - **chore:** fix JavaScript lint errors [(#16576)](https://github.com/stdlib-js/stdlib/pull/16576) _(by pragyan shankar, Athan Reines)_
 -   [`b3f179a`](https://github.com/stdlib-js/stdlib/commit/b3f179aa1cd774303f83661434c5e459e1199558) - **chore:** fix EditorConfig lint errors [(#16096)](https://github.com/stdlib-js/stdlib/pull/16096) _(by Aykut Güney)_
 -   [`dca1108`](https://github.com/stdlib-js/stdlib/commit/dca1108ecd60ec63ce4dcb4305000c2390c93c49) - **chore:** use `format` for error messages in `datasets/*` build scripts [(#12157)](https://github.com/stdlib-js/stdlib/pull/12157) _(by Philipp Burckhardt)_
 -   [`a297305`](https://github.com/stdlib-js/stdlib/commit/a2973058c05b9d01c7045190a06568d4fefdf5c5) - **bench:** refactor to use string interpolation in `datasets` [(#11618)](https://github.com/stdlib-js/stdlib/pull/11618) _(by Karan Anand)_
@@ -39,11 +40,13 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
 -   Aykut Güney
 -   Karan Anand
 -   Philipp Burckhardt
+-   pragyan shankar
 
 </section>
 
